@@ -1,7 +1,7 @@
 LATESTARTSERVICE=true
 
 ui_print "------------------------------------"
-ui_print "       ANYA MELFISSA THERMAL        "
+ui_print "         NATCHA THERMAL            "
 ui_print "------------------------------------"
 ui_print "         By: Kanagawa Yamada        "
 ui_print "------------------------------------"
@@ -23,7 +23,7 @@ ui_print " "
 ui_print "------------------------------------"
 ui_print "            MODULE INFO             "
 ui_print "------------------------------------"
-ui_print "Name : Anya Melfissa Thermal"
+ui_print "Name : Natcha Thermal"
 ui_print "Version : 8.0"
 ui_print " "
 
@@ -33,10 +33,10 @@ ui_print "------------------------------------"
 ui_print " "
 
 cp -r "$MODPATH"/Anya.png /data/local/tmp >/dev/null 2>&1
-unzip -o "$ZIPFILE" 'AnyaMelfissa' -d $MODPATH >&2
+unzip -o "$ZIPFILE" 'NatchaThermal' -d $MODPATH >&2
 set_perm_recursive $MODPATH 0 0 0755 0755
-set_perm $MODPATH/AnyaMelfissa 0 0 0777
-chmod +x $MODPATH/AnyaMelfissa
+set_perm $MODPATH/NatchaThermal 0 0 0777
+chmod +x $MODPATH/NatchaThermal
 [ -f "$MODPATH/AnyaConfig.txt" ] && set_perm $MODPATH/AnyaConfig.txt 0 0 0777
 
 

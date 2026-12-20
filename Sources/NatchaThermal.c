@@ -1,6 +1,6 @@
 #define _GNU_SOURCE
 /*
-Anya Melfissa Thermal - Anya Thermal Kernel Level Like Logic
+Natcha Thermal - Anya Thermal Kernel Level Like Logic
 Copyright (C) 2026 Kanagawa Yamada
 */
 
@@ -13,8 +13,8 @@ Copyright (C) 2026 Kanagawa Yamada
 #include <sys/stat.h>
 #include <sys/mount.h>
 
-#define FAKE_TEMP_FILE "/data/adb/modules/AnyaMelfissa/fake_temp"
-#define FAKE_ZERO_FILE "/data/adb/modules/AnyaMelfissa/fake_zero"
+#define FAKE_TEMP_FILE "/data/adb/modules/NatchaThermal/fake_temp"
+#define FAKE_ZERO_FILE "/data/adb/modules/NatchaThermal/fake_zero"
 #define FAKE_TEMP_VALUE "30000\n"
 #define FAKE_ZERO_VALUE "0\n"
 #define THERMAL_DIR "/sys/class/thermal"
@@ -137,13 +137,13 @@ void restore_thermal() {
 
 void exec_anya_kawaii() {
     restore_thermal();
-    system("sed -i 's/^ANYA .*/ANYA 0/' /data/adb/modules/AnyaMelfissa/AnyaConfig.txt 2>/dev/null");
+    system("sed -i 's/^ANYA .*/ANYA 0/' /data/adb/modules/NatchaThermal/AnyaConfig.txt 2>/dev/null");
 }
 
-void exec_anya_melfissa() {
+void exec_natcha_thermal() {
     restore_thermal();
     spoof_thermal();
-    system("sed -i 's/^ANYA .*/ANYA 1/' /data/adb/modules/AnyaMelfissa/AnyaConfig.txt 2>/dev/null");
+    system("sed -i 's/^ANYA .*/ANYA 1/' /data/adb/modules/NatchaThermal/AnyaConfig.txt 2>/dev/null");
 }
 
 int main(int argc, char *argv[]) {
@@ -151,7 +151,7 @@ int main(int argc, char *argv[]) {
         if (strcmp(argv[1], "0") == 0) {
             exec_anya_kawaii();
         } else if (strcmp(argv[1], "1") == 0) {
-            exec_anya_melfissa();
+            exec_natcha_thermal();
         }
     }
     return 0;

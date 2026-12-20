@@ -110,7 +110,7 @@ fun Page1(
                 )
 
                 Text(
-                    text = "Anya Melfissa Thermal",
+                    text = "Natcha Thermal",
                     style = MaterialTheme.typography.titleLarge.copy(
                         fontSize = 36.sp, 
                         lineHeight = 42.sp,
@@ -195,7 +195,7 @@ fun Page1(
                         onCheckedChange = { isChecked ->
                             onDisableThermalChange(isChecked)
                             coroutineScope.launch(Dispatchers.IO) {
-                                val scriptCommand = if (isChecked) "su -M -c '/data/adb/modules/AnyaMelfissa/AnyaMelfissa 1'" else "su -M -c '/data/adb/modules/AnyaMelfissa/AnyaMelfissa 0'"
+                                val scriptCommand = if (isChecked) "su -M -c '/data/adb/modules/NatchaThermal/NatchaThermal 1'" else "su -M -c '/data/adb/modules/NatchaThermal/NatchaThermal 0'"
                                 Shell.cmd(scriptCommand).exec()
                                 
                                 val componentName = android.content.ComponentName(context, AnyaTileService::class.java)

@@ -33,8 +33,8 @@ class AnyaTileService : TileService() {
             val newState = arg == "1"
             
             // Execute the binary to toggle thermal state
-            Log.d("AnyaTile", "Executing AnyaMelfissa $arg")
-            val scriptCommand = if (arg == "1") "su -M -c '/data/adb/modules/AnyaMelfissa/AnyaMelfissa 1'" else "su -M -c '/data/adb/modules/AnyaMelfissa/AnyaMelfissa 0'"
+            Log.d("AnyaTile", "Executing NatchaThermal $arg")
+            val scriptCommand = if (arg == "1") "su -M -c '/data/adb/modules/NatchaThermal/NatchaThermal 1'" else "su -M -c '/data/adb/modules/NatchaThermal/NatchaThermal 0'"
             Shell.cmd(scriptCommand).exec()
             
             // Optimistically update the tile state without querying mount again immediately
