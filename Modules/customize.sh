@@ -32,7 +32,7 @@ ui_print "         INSTALLING MODULES         "
 ui_print "------------------------------------"
 ui_print " "
 
-cp -r "$MODPATH"/Anya.png /data/local/tmp >/dev/null 2>&1
+cp -r "$MODPATH"/Natcha.png /data/local/tmp >/dev/null 2>&1
 unzip -o "$ZIPFILE" 'NatchaThermal' -d $MODPATH >&2
 set_perm_recursive $MODPATH 0 0 0755 0755
 set_perm $MODPATH/NatchaThermal 0 0 0777
