@@ -1,35 +1,10 @@
 LATESTARTSERVICE=true
 
-ui_print "------------------------------------"
-ui_print "         NATCHA THERMAL            "
-ui_print "------------------------------------"
-ui_print "         By: Kanagawa Yamada        "
-ui_print "------------------------------------"
-ui_print " "
-
-ui_print "------------------------------------"
-ui_print "            DEVICE INFO             "
-ui_print "------------------------------------"
-ui_print "DEVICE : $(getprop ro.build.product) "
-ui_print "MODEL : $(getprop ro.product.model) "
-ui_print "MANUFACTURE : $(getprop ro.product.system.manufacturer) "
-ui_print "PROC : $(getprop ro.product.board) "
-ui_print "CPU : $(getprop ro.hardware) "
-ui_print "ANDROID VER : $(getprop ro.build.version.release) "
-ui_print "KERNEL : $(uname -r) "
-ui_print "RAM : $(free | grep Mem |  awk '{print $2}') "
-ui_print " "
-
-ui_print "------------------------------------"
-ui_print "            MODULE INFO             "
-ui_print "------------------------------------"
 ui_print "Name : Natcha Thermal"
 ui_print "Version : 8.0"
 ui_print " "
 
-ui_print "------------------------------------"
 ui_print "         INSTALLING MODULES         "
-ui_print "------------------------------------"
 ui_print " "
 
 cp -r "$MODPATH"/Natcha.png /data/local/tmp >/dev/null 2>&1
@@ -40,9 +15,7 @@ chmod +x $MODPATH/NatchaThermal
 [ -f "$MODPATH/AnyaConfig.txt" ] && set_perm $MODPATH/AnyaConfig.txt 0 0 0777
 
 
-ui_print "------------------------------------"
 ui_print "        INSTALLING MODULES OK       "
-ui_print "------------------------------------"
 
 if unzip -l "$ZIPFILE" 'AnyaThermal.apk' >/dev/null 2>&1; then
   ui_print " "
@@ -74,8 +47,3 @@ if unzip -l "$ZIPFILE" 'AnyaThermal.apk' >/dev/null 2>&1; then
   # Clean up APK from module directory to save space
   rm -f "$MODPATH/AnyaThermal.apk" >/dev/null 2>&1
 fi
-
-ui_print " "
-ui_print "  Even if you install this module   "
-ui_print "Your phone won't transform into Anya" 
-ui_print "         [Kanagawa Yamada]          "
